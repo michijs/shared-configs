@@ -9,12 +9,12 @@
   "type": "module",
   "version": "0.0.38",
   "exports": {
-    "./wrangler.json": "./wrangler.json",
+    "./cloudflare.json": "./cloudflare.json",
     "./tsconfig": "./tsconfig.json",
     "./bunfig.toml": "./bunfig.toml"
   },
   "files": [
-    "wrangler.json",
+    "cloudflare.json",
     "tsconfig.json",
     "bunfig.toml"
   ],

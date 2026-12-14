@@ -1,0 +1,8 @@
+{
+  "compatibilityDate": "2025-11-16",
+  "workersDev": false,
+  "previewUrls": true,
+  "assets": {
+    "notFoundHandling": "single-page-application"
+  }
+}
